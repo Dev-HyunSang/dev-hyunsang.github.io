@@ -8,7 +8,7 @@ showAuthor: false
 ![My Profile Photo](./profile.JPG)
 
 > **_인간은 노력하는 한, 방황하느니._**  
-> **_Es irrt der Mensch, solang' er strebt._**
+> **_Es irrt der Mensch, solang' er strebt._**  
 > 요한 볼프강 폰 괴테
 
 ---
@@ -22,8 +22,12 @@ showAuthor: false
 
 - **Work Experience:**
     - Software Engineer [@Alan Inc.](https://www.alango.xyz/) (2026.09 ~ Current)
+        - Development of a Sign Language Translator Using Machine Learning
     - Cyber Security MOS [@ROKA HQ](https://www.army.mil.kr/sites/army/index.do) (2024.03 ~ 2025.09, Mandatory Military Service)
+        - Performing tasks related to managing internal and external cyber operations situations and providing initial response to cyber incidents for Army operational control units (Army Operations Command, Operational Command, Corps/Division)
+        - Operation of security solutions and equipment, including Splunk SIEM, AhnLab SOAR, AhnLab UTM, TMS, IPS, and WAF, as well as Genians NAC; identification and blocking of cyberattacks on internal and external networks
     - Software Engineer [@TeamGRIT](https://teamgrit.kr) (2021.08 ~ 2023.08)
+        - Developing Media Storage Using the Golang
 
 - **Community Experience:**
     - Organizer [@PyCon Korea](https://pycon.kr) (2026.03 ~ Current)
