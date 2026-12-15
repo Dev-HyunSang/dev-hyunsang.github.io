@@ -17,4 +17,6 @@ export const mainMenu = [
   { name: 'Topics', url: '/topics/' },
   { name: 'Highlights', url: '/highlights/' },
   { name: 'About me', url: '/about/' },
+  { name: 'Now', url: '/now/' },
+  { name: 'Wiki', url: 'https://wiki.hyunsang.dev/' },
 ];
